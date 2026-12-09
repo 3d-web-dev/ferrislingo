@@ -1,0 +1,12 @@
+services:
+  ferrislingo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        PUBLIC_URL: "./"
+    image: ferrislingo:latest
+    container_name: ferrislingo
+    ports:
+      - "8080:80"
+    restart: unless-stopped
